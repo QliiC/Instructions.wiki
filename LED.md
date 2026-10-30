@@ -1,5 +1,5 @@
 # Objectif
-![alt](https://github.com/QliiC/Instructions/blob/main/images/c1.png)
+![alt](./QliiC/Instructions/blob/main/images/c1.png)
 
 
 # Matériel et outils
